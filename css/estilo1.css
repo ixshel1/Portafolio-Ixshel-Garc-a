@@ -1,0 +1,160 @@
+
+:root {
+  --azul-claro: #B8C6D7;
+  --azul: #2F446D;
+  --azul-oscuro: #18243E;
+  --marron: #482B25;
+  --beige: #AB8D6B;
+  --texto: #f0f0f0;
+  --fondo: #0F172A;
+  --acentos: var(--beige);
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+header {
+  background-color: var(--azul-oscuro);
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+nav h1 {
+  font-size: 1.5rem;
+  color: var(--acentos);
+}
+
+
+.portada {
+  margin-top: 2rem;
+}
+
+.portada h2 {
+  font-size: 2.5rem;
+  color: var(--azul-claro);
+}
+
+.portada p {
+  font-size: 1.2rem;
+}
+
+main {
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.proyecto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+.texto {
+  flex: 1 1 300px;
+  min-width: 250px;
+  justify-content: center;
+}
+
+.texto h3 {
+  color: var(--beige);
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.texto h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.texto p {
+  margin: 1rem 0;
+}
+
+.texto a {
+  color: var(--acentos);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.galeria {
+  flex: 2 1 300px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.galeria img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: var(--azul);
+  text-align: center;
+  padding: 1rem;
+  color: white;
+  bottom: 0%;
+}
+
+@media screen and (max-width: 1024px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .portada h2{
+    font-size: 2rem;
+  }
+
+.texto h2{
+  font-size: 1.6rem;
+}
+  }
+
+@media screen and (max-width: 768px) {
+  .proyecto{
+    flex-direction: column;
+    text-align: center;
+  }
+  .galeria img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 480px){
+  nav h1{
+    font-size: 1.2rem;
+   }
+   .portada h2{
+    font-size: 1.6rem;
+   }
+   .portada p{
+    font: 1rem;
+   }
+   .texto h2{
+    font-size: 1.3rem;
+   }
+   .galeria img{
+    max-width: 90%;
+   }
+}

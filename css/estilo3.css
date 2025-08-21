@@ -1,0 +1,161 @@
+:root {
+  --azul-claro: #B8C6D7;
+  --azul: #2F446D;
+  --azul-oscuro: #18243E;
+  --marron: #482B25;
+  --beige: #AB8D6B;
+  --texto: #f0f0f0;
+  --fondo: #0F172A;
+  --acentos: var(--beige);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+header {
+  background-color: var(--azul-oscuro);
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+main {
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.proyecto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+
+.texto {
+  flex: 1 1 300px;
+  min-width: 250px;
+  justify-content: left;
+}
+
+.texto h3 {
+  color: var(--beige);
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.texto h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.texto p {
+  margin: 1rem 0;
+}
+
+.texto a {
+  color: var(--acentos);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.galeria {
+  flex: 2 1 300px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.galeria img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.galeria2 img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: var(--azul);
+  text-align: center;
+  padding: 1rem;
+  color: white;
+  margin-top: auto;
+}
+
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem 0;
+  }
+
+  nav ul.menu {
+    flex-direction: column;
+    margin: 1rem 0;
+  }
+
+  .proyecto {
+    flex-direction: column;
+    text-align: center;
+  }
+  .texto{
+    text-align: center;
+  }
+
+
+  .galeria img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .galeria2 img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .texto h2 {
+    font-size: 1.4rem;
+  }
+
+  .texto p {
+    font-size: 0.95rem;
+  }
+  .galeria img {
+   gap: 0.5rem;
+  }
+  .galeria2 img{
+    gap: 0.5rem;
+  }
+    .galeria img {
+   max-width: 90%;
+  }
+  .galeria2 img{
+    max-width: 90%;
+  }
+
+
+}

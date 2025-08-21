@@ -1,0 +1,144 @@
+:root {
+  --azul-claro: #B8C6D7;
+  --azul: #2F446D;
+  --azul-oscuro: #18243E;
+  --marron: #482B25;
+  --beige: #AB8D6B;
+  --texto: #f0f0f0;
+  --fondo: #0F172A;
+  --acentos: var(--beige);
+}
+ 
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+header {
+  background-color: var(--azul-oscuro);
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+nav h1 {
+  font-size: 1.5rem;
+  color: var(--acentos);
+}
+
+
+.boton {
+  background-color: var(--acentos);
+  color: var(--fondo);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 0.5rem;
+}
+
+.portada {
+  margin-top: 2rem;
+}
+
+.portada h2 {
+  font-size: 2.5rem;
+  color: var(--azul-claro);
+}
+
+.portada p {
+  font-size: 1.2rem;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+.encabezado {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.encabezado h1 {
+  font-size: 40px;
+  margin-bottom: 5px;
+  color: #b8c6d7;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: #b8c6d7;
+  margin-bottom: 30px;
+}
+
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+.contenido {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.texto {
+  max-width: 400px;
+  text-align: left;
+}
+
+.texto h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #ab8d6b;
+  text-align: left;
+}
+
+.texto p {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.imagen img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  background-color: var(--azul);
+  text-align: center;
+  padding: 1rem;
+  color: white;
+  bottom: 0%;
+}
+
+
+@media (max-width: 992px) {
+  .contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .texto {
+    text-align: center;
+  }
+}
